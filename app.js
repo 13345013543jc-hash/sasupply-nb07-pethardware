@@ -104,7 +104,7 @@
 
   const SAMPLE_PRESET = { "01-01": 2, "01-04": 2, "02-01": 2, "03-04": 2, "04-01": 2 };
   const GP20_PRESET = { "01-01": 70, "01-04": 60, "02-01": 60, "03-01": 60, "04-01": 60 };
-  const HQ40_PRESET = { "01-01": 150, "01-02": 100, "01-04": 140, "01-06": 120, "02-01": 130, "02-02": 110, "03-01": 120, "03-04": 120, "04-01": 120, "04-02": 110 };
+  const HQ40_PRESET = { "01-01": 140, "01-02": 95, "01-04": 135, "01-06": 115, "02-01": 125, "02-02": 105, "03-01": 115, "03-04": 115, "04-01": 115, "04-02": 105 };
 
   const state = {
     bom: Object.assign({}, GP20_PRESET),
@@ -227,7 +227,9 @@
 
     scenes.forEach((sc, idx) => {
       if (!sc) return;
-      const isVisible = idx === activeIdx || (idx === activeIdx + 1 && p >= TRANSITIONS[Math.min(3, idx - 1)]?.start);
+      const prevTr = idx > 0 ? TRANSITIONS[idx - 1] : null;
+      const nextTr = idx < 4 ? TRANSITIONS[idx] : null;
+      const isVisible = idx === activeIdx || (nextTr && p >= nextTr.start && p <= nextTr.end) || (prevTr && p >= prevTr.start && p <= prevTr.end);
       if (idx === 0) {
         sc.style.opacity = "1";
         sc.style.visibility = "visible";
@@ -369,6 +371,10 @@
   }
 
   async function glideToStop(targetIdx) {
+    if (targetIdx === 1) preloadGroup("g0");
+    if (targetIdx === 2) preloadGroup("g1");
+    if (targetIdx === 3) preloadGroup("g2");
+    if (targetIdx === 4) preloadGroup("g3");
     const idx = clamp(targetIdx, 0, CHAPTER_STOPS.length - 1);
     const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
     const startY = window.scrollY;
