@@ -579,7 +579,7 @@
 
     const lines = [
       "SASUPPLY NB-07 SMART PET HARDWARE & COMPANION GEAR RFQ",
-      "Supplier Entity: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.",
+      "Supplier Entity: SASUPPLY Co., Ltd. | Qingdao Huicai Supply Co., Ltd.",
       "Trade Terms: " + state.incoterm,
       "Co-Load Option: " + (coLoadItems.length ? coLoadItems.join(" + ") : "Standalone NB-07 Pet Hardware Shipment"),
       "Settlement: 30% Deposit / 40% On-Site AQL 2.5 & 24H Burn-In Pass / 30% Loading Video & B/L",
