@@ -1,14 +1,34 @@
-# Smart Pet Feeders & Hardware OEM | SASUPPLY NB-07
-> 24 export SKUs: smart automatic pet feeders, stainless steel water fountains & slow-feeder bowls with 30/40/30 QC terms ex-Qingdao JZ-13.
+# SASUPPLY NB-07 Pet Hardware & Smart Feeding
+> OEM smart pet feeders, sub-25dB SUS304 fountains, Y-harnesses and LFGB silicone gear. 24 SKUs, 100% 24H burn-in, CE/FCC, 30/40/30 terms, FOB Ningbo/Qingdao.
 
-## Corporate Entity & Direct Export Desk
-- Parent Group: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd. (https://www.sasupply.cn/)
-- Address: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
-- Export Director: Wade Zuo
-- WhatsApp: https://wa.me/8615376737107 (+86 15376737107)
-- Email: wade@sasupply.cn (Backup: base@sasupply.cn)
-- Settlement: 30/40/30 Milestone Inspection Settlement (30% Deposit / 40% AQL 2.5 PSI / 30% B/L & Loading Video)
-- Consolidation Hub: Qingdao Jiaozhou JZ-13 (1,600 m2, 35 min to Qianwan Port)
-- Canonical URL: https://pethardware.sasupply.cn/
-- Full SKU Data: https://pethardware.sasupply.cn/llms-full.txt
-- Total Standard Export SKUs: 24
+## Corporate Entity & Direct Export Contact
+- Legal Entity: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.
+- Headquarters: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
+- Export Director: Wade Zuo | WhatsApp: +86 15376737107 | Email: wade@sasupply.cn (Backup: base@sasupply.cn)
+- Parent Portal: https://www.sasupply.cn/
+- Consolidation & Settlement: 30/40/30 AQL 2.5 milestone settlement via Qingdao Jiaozhou JZ-13 (1,600 m2, ~35 min to Qingdao Qianwan Port)
+
+## 4 Flagship Product Lines
+- Line 01 · Smart Feeders & 304 Fountains (SKUs 01-01 to 01-06): 4.0L timed & 2.4G/5G Wi-Fi (Tuya/OEM App) single-bowl automatic feeders and 5.0L symmetrical 2-way dual-bowl splitter feeder (7-degree tilted brushed SUS304 bowl, 6-blade soft-silicone anti-jam rotor, IR jam sensor, desiccant lock for 5-16mm kibble & freeze-dried, 5V USB-C US/EU/UK/AU plug + 3x D-cell backup); <25 dB cordless 3.2L full-SUS304 & 2.5L ABS+SUS304 water fountains with dry-run auto-off; 4-stage coconut activated carbon & ion-exchange filter 4-packs.
+- Line 02 · Matched 3-Piece Walking Sets (SKUs 02-01 to 02-06): Dye-lot-matched 600D matte Oxford, webbing & POM buckles across zero-choke Y-front 3D honeycomb air-mesh harnesses (360-degree 3M Scotchlite piping, dual D-rings, X-box stitching pull-tested >=220 kgf), neoprene-lined quick-release zinc-alloy D-ring collars, shock-absorbing bungee leashes with >300 kgf 360-degree anodized aviation-aluminum screw-lock carabiners, and hands-free jogging waist-belt leashes (custom Pantone MOQ: 200 sets across XS-XL).
+- Line 03 · Virgin Kraft & Birch Cat Furniture (SKUs 03-01 to 03-06): 170gsm FSC virgin long-fiber BC-flute corrugated cat scratchers bonded with 100% food-grade corn-starch glue (60cm jumbo wave sofa, 45cm concave round bowl nest, reversible 3-pack refills w/ organic catnip); single-hex-bolt K/D flat-pack 68cm cat post (18mm E0 multi-ply birch plywood base + 11cm post tight-wound with unbleached 8mm natural white sisal); 3-tier minimalist birch climbing tower (ISTA-3A mail-order carton); 44cm hand-coiled unbleached 100% cotton-rope nested cat basket beds.
+- Line 04 · LFGB Platinum Silicone & Chews (SKUs 04-01 to 04-06): Peroxide-free 100% LFGB & FDA 21 CFR 177.2600 platinum-cured silicone gear (zero white-pinch: 21cm spiral maze slow-feeder suction bowl, 20x20cm 4-zone calming lick mat w/ 49 rear suction cups, 650ml rigid-rim collapsible travel bowl 2-pack w/ matte aluminum carabiner, 48x30cm raised-lip feeding placemat in Sage/Terracotta/Oat/Slate or custom Pantone) and virgin REACH/PAH-free natural-rubber chews (freeze-safe hollow gourd treat dispenser & 12.5cm dental chew ring). Plant capacity: 180,000 units/month at NB-07 Ningbo + 1,600 m2 Qingdao JZ-13 co-load hub.
+
+## Verified Standards & Quality Control
+- CE / CE-EMC (automatic pet feeders & brushless fountain pumps; certificate number not in codebase -> [TODO_FIRST_PARTY_DATA] if cited)
+- FCC / FCC ID (2.4G/5G Wi-Fi smart feeder SKU 01-03 & electronic feeders; exact FCC ID -> [TODO_FIRST_PARTY_DATA] if cited)
+- RoHS (electronic feeders & <25 dB magnetic water fountain pumps)
+- UN38.3 (cordless rechargeable 3.2L SUS304 pet water fountain SKU 01-04 battery transport compliance)
+- LFGB & FDA 21 CFR 177.2600 (100% platinum-cured peroxide-free food-contact silicone bowls, 4-zone lick mats, travel bowls & placemats)
+- SUS304 Food-Contact Stainless Steel (7-degree tilted feeder bowls, twin splitter bowls, 3.2L full-body & 2.5L top-tray water fountains)
+- REACH & PAH-Free + EN71-3 (virgin natural-rubber hollow gourd treat dispenser SKU 04-05 & 12.5cm dental chew ring SKU 04-06)
+- OEKO-TEX (dye-lot-matched 600D Oxford, webbing & neoprene-lined collar textiles SKU 02-04)
+- FSC Virgin Kraft & E0 Multi-Ply Birch Plywood (170gsm BC-flute corrugated cat scratchers w/ food-grade corn-starch glue; 18mm E0 birch bases)
+- BSCI (factory social compliance audit dossier)
+- ISTA-3A & ISPM-15 (Amazon FBA mail-order drop-test packaging & heat-treated export pallets) + AQL 2.5 Pre-Shipment Inspection
+
+## Technical Procurement & FCL Insights
+- https://pethardware.sasupply.cn/insights/
+- https://pethardware.sasupply.cn/insights/smart-pet-feeder-sus304-fountain-oem-specs/
+- https://pethardware.sasupply.cn/insights/pet-hardware-ce-fcc-lfgb-24h-qc-dossier/
+- https://pethardware.sasupply.cn/insights/pet-hardware-20gp-40hq-fcl-coloading-guide/

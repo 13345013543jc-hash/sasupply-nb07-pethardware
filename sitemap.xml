@@ -1,9 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://pethardware.sasupply.cn/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pethardware.sasupply.cn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pethardware.sasupply.cn/"/>
+  </url>
+  <url>
+    <loc>https://pethardware.sasupply.cn/insights/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pethardware.sasupply.cn/insights/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pethardware.sasupply.cn/insights/"/>
+  </url>
+  <url>
+    <loc>https://pethardware.sasupply.cn/insights/smart-pet-feeder-sus304-fountain-oem-specs/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pethardware.sasupply.cn/insights/smart-pet-feeder-sus304-fountain-oem-specs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pethardware.sasupply.cn/insights/smart-pet-feeder-sus304-fountain-oem-specs/"/>
+  </url>
+  <url>
+    <loc>https://pethardware.sasupply.cn/insights/pet-hardware-ce-fcc-lfgb-24h-qc-dossier/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pethardware.sasupply.cn/insights/pet-hardware-ce-fcc-lfgb-24h-qc-dossier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pethardware.sasupply.cn/insights/pet-hardware-ce-fcc-lfgb-24h-qc-dossier/"/>
+  </url>
+  <url>
+    <loc>https://pethardware.sasupply.cn/insights/pet-hardware-20gp-40hq-fcl-coloading-guide/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pethardware.sasupply.cn/insights/pet-hardware-20gp-40hq-fcl-coloading-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pethardware.sasupply.cn/insights/pet-hardware-20gp-40hq-fcl-coloading-guide/"/>
   </url>
 </urlset>
